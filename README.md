@@ -16,3 +16,8 @@ and publish the reusable parts as open source.
 - Verification tooling for business data (CSV reconciliation, change checking)
 - Small web games and apps, roughly one release a month
 - AI-agent workflows for development and operations
+## Projects
+
+- **[SpeedCheckAI](https://github.com/kotokotokanato/speedcheck-ai-next)** — Privacy-conscious internet speed measurement and diagnosis web app.
+- **[5秒Wikipedia (five-second-wikipedia)](https://github.com/kotokotokanato/five-second-wikipedia)** — A memory game: view a Wikipedia article for five seconds and recall it.
+- **[kasa-iru](https://github.com/kotokotokanato/kasa-iru)** — One-line answer to "do I need an umbrella today?" based on rain until you get home.
